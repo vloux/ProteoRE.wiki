@@ -1,0 +1,23 @@
+### General discussion   
+* **Galaxy GUI**: Put all components together in ProteoRE section
+* **Github**: Merged components from different branches into master
+* **Add tests for each component** [#40](https://github.com/ifb-git/ProteoRE/issues/40) except from:  
+    * MApping on an interactome  
+    * Get Data
+
+### TODO  
+* **ID mapping**: use Uniprot source file instead of neXtprot [#20](https://github.com/ifb-git/ProteoRE/issues/20), [#38](https://github.com/ifb-git/ProteoRE/issues/38), [#39](https://github.com/ifb-git/ProteoRE/issues/39)
+    * Yves checks how he achieved the source file to find an automatic way for future update.  
+* **Get Data**: merge components "Filter your data with HPA information" and "Retrieve information from public databases" into Get Data component [#29](https://github.com/ifb-git/ProteoRE/issues/29), [#36](https://github.com/ifb-git/ProteoRE/issues/36)
+* **Visualization plugin**  
+    * Test with other Galaxy instance  
+    * Valentin will discuss it with Galaxy and other administrators team 
+* Test components (issues tagged ToTest and others) 
+* Check ToolShed license, author and other policies
+* Provide users the version, date...of reference data using in each components
+* **Webpage**: proteore.org for basic information and contact, components to be deployed into migale's production Galaxy
+
+**Yves will have a talk in Germany this October**
+
+### Next technical meeting  
+Next technical meeting will be at 9h30 11/09/17.
