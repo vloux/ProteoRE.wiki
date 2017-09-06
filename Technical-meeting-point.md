@@ -1,3 +1,5 @@
+
+# Monday,September 4th 2017
 ### General discussion   
 * **Galaxy GUI**: Put all components together in ProteoRE section
 * **Github**: Merged components from different branches into master
