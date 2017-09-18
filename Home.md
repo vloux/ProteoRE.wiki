@@ -1,1 +1,1 @@
-[Monday Technical Meetings Notes]
+[Monday Technical Meetings Notes](https://github.com/ifb-git/ProteoRE/wiki/Technical-meeting-point)
