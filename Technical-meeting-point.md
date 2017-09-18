@@ -1,4 +1,5 @@
 # Monday,September 18th 2017
+LN, VL
 ## General discussion   
 **Deadline for HUPO reached** :
 * [**Components deposited in main toolshed**](https://toolshed.g2.bx.psu.edu/repository/browse_repositories_by_user?user_id=ddb07451013141e7) , except get_data (need formal validation) and mapping on interactome (not in this milestone)
