@@ -1,4 +1,13 @@
+# Monday,September 18th 2017
+## General discussion   
+Deadline for HUPO reached :
+* [**Components deposited in main toolshed**](https://toolshed.g2.bx.psu.edu/repository/browse_repositories_by_user?user_id=ddb07451013141e7) , except get_data (need formal validation) and mapping on interactome (not in this milestone)
+* Components deployed on Migale Galaxy production instance, under the "Proteore" section
 
+Problems/ issues that still need to be resolved :
+* Goprofiles conda packaging (Mac platform specific problem for biobase dependency)  
+* get_data component validation
+* description of the components in the TS still need polishing : add [proteore] tags, add a readme file wih the acknowledgements, … See [#43](https://github.com/ifb-git/ProteoRE/issues/43) 
 # Monday,September 4th 2017
 ### General discussion   
 * **Galaxy GUI**: Put all components together in ProteoRE section
