@@ -3,6 +3,7 @@ LN, VL, YV, FC
 
 ## General dicussion
 **Feedback from HUPO**
+* Yves starts the meeting by congratulating all the participants in the project, and more particularly Lien, for having achieved Hupo deadline. This is a great milestone for our project ! 
 * Good perception of the poster. Somme people interested 
 * There are still some bugs to be fixed (YV write issues)
 
