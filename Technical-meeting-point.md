@@ -1,3 +1,36 @@
+# Monday, September 25th 2017
+LN, VL, YV, FC
+
+## General dicussion
+**Feedback from HUPO**
+* There are still some bugs to be fixed
+
+**Technical points - TODO**
+* **Get Data** (Retrieve information from public database)
+
+    Keep Lisa's version, verify the output file
+
+* **Tools dependencies**
+    * **goprofiles**: discuss with Olivier 
+    * Create **topGO** dependencies
+
+* **Interactive tours**
+    * Fix boxes position bugs
+    * Firefox plugin for easy tours building
+    * How to distribute tours to others?
+    
+    -> Announce Grenoble side about this
+
+* **Visualization**
+
+* **Toolshed repository name and author**
+    * **Name**: cannot be changed if it is cloned -> contact toolshed host to ask for modifications
+    * **Author**: create proteore as user and add to author (change ownership if possible)
+
+* **Proteore website**: Set rights to Yves for modifying the texts
+
+***
+
 # Monday,September 18th 2017
 LN, VL
 ## General discussion   
