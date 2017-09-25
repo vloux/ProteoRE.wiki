@@ -3,31 +3,31 @@ LN, VL, YV, FC
 
 ## General dicussion
 **Feedback from HUPO**
-* There are still some bugs to be fixed
+* Good perception of the poster. Somme people interested 
+* There are still some bugs to be fixed (YV write issues)
 
 **Technical points - TODO**
-* **Get Data** (Retrieve information from public database)
-
-    Keep Lisa's version, verify the output file
+* **Get Data** component (Retrieve information from public database)
+  *  Keep Lisa's version, verify the output file
 
 * **Tools dependencies**
-    * **goprofiles**: discuss with Olivier 
+    * **goprofiles**: dependency problem (https://github.com/ifb-git/ProteoRE/issues/27). Platform (Max OS X) specific and related to Conda. LN will work with Valentin Marcon and Olivier Inizan (Migale) to solve it.
     * Create **topGO** dependencies
 
 * **Interactive tours**
-    * Fix boxes position bugs
-    * Firefox plugin for easy tours building
-    * How to distribute tours to others?
+    * See if boxes position has been fixed by Galaxy's last update
+    * Try the Firefox plugin for easy tours building https://addons.mozilla.org/en-US/firefox/addon/galaxy-tour-builder/
+    * How to distribute tours to others ? Is there a section for that in the TS ?
     
-    -> Announce Grenoble side about this
+    -> Make a memo to Grenoble about those different questions, propose an organization to buimld (define content and produce) interactive tours.
 
-* **Visualization**
+* **ToolShed**
 
 * **Toolshed repository name and author**
-    * **Name**: cannot be changed if it is cloned -> contact toolshed host to ask for modifications
-    * **Author**: create proteore as user and add to author (change ownership if possible)
+    * **Name**: cannot be changed if it is cloned -> contact toolshed adminstrators to ask for modifications
+    * **Author**: create proteore as user and add it as an author (change ownership if possible)
 
-* **Proteore website**: Set rights to Yves for modifying the texts
+* **Proteore website**: YV will modify the text
 
 ***
 
