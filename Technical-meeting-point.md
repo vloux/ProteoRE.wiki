@@ -1,3 +1,44 @@
+# Tuesday, October 3rd 2017
+LN, VL, YV, FC, .
+
+## Technical points
+Yves tested the tools with a larger dataset (~5000 proteins)
+* **ID Converter**
+  * Got all "NA" as results: problem of defining input ID type
+    * update help section: add example of ID for each options, warn users in case they got this problem, they should check if the input ID type are the right one
+    * print warning message to output console
+  * Automatically update the source files 
+  * Near future: add more organisms
+
+* **Link2reactome**
+  * Error from Reactome web service: catch the error and print error message to users
+
+* **Get Data**
+  * Yves validated the tool
+  * To be deployed to the ToolShed
+
+* **Toolshed**
+  * Create proteore user: Valentin did
+  * Create new repos: 
+    * with tag "proteore" in title
+    * owner: proteore
+    * define new name, description of tools (repos)
+  * In old repos, announce the right repos and link to them
+
+* **Tool dependencies**
+  * update in git issues
+
+* **Interactive tours**
+  * Use Maud's dataset for tours (Jvenn)
+
+* **proteore website**
+
+  Yves did modify the text
+
+* Plan meeting in Grenoble ~6-7/11/17
+
+***
+
 # Monday, September 25th 2017
 LN, VL, YV, FC
 
