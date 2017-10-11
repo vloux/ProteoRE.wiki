@@ -1,3 +1,23 @@
+# Wednesday, October 10th 2017
+LN, VL, YV, FC
+
+## Components specifications
+* Divide tools into different sub-sections 
+* Modify titles according to [Yves's doc](https://bioproj.cea.fr/redmine/projects/proteore/repository/files/raw/Use_Cases_ProteoRE/ProteoRE_UC1_Tools_Title_Proposal.docx)
+* Divide Retrieve info from public databases into separated tools for each database
+  * Update the one of HPA (Yves'll add more details via Git issue)
+* Remove component Filter your protein using HPA
+* Upload ready components to ToolShed using Proteore username
+
+## Technical points
+* topGO & goProfiles
+  * test dependencies again in mac os platform
+  * fix topGO's test
+* Interactive tours: test in fresh galaxy 
+* ID Converter: 1 to many IDs -> note in help section 
+
+***
+
 # Tuesday, October 3rd 2017
 LN, VL, YV, FC, .
 
