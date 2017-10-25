@@ -1,3 +1,43 @@
+# Wednesday, October 25th 2017
+
+## Planification
+
+### New milestone: ToolShed related (03/11/2017)
+
+* General issues (will remain opened for new components and updates)
+  * #40: Add tests block for each components
+  * #43: License and copy right
+  * #52: ToolShed
+
+* Issues to be solved
+  * #26: GOprofiles: remove duplicated entries
+  * #27: GOprofiles dependencies
+  * #49: Link2reactome: error when web-service is unavailable
+  * #40: Add tests block for each components   
+
+### New component: Selection and annotation by tissue expression HPA
+
+### Interactive tours
+
+### Other issues
+
+* To be discussed 
+  * #55: Create ID converter source file
+
+* Related to Lisa
+  * #12: topGO: GUI 
+  * #14: Visualization
+  * #41: plug-in (visualization) works on local instance but not on migale
+
+* Other enhancement
+  * #20: ID converter: map other species ID
+  * #13: for components using Annotation package: add more species
+  * #21: Numerical input fields
+  * #23: Jvenn display %
+  
+
+***
+
 # Wednesday, October 10th 2017
 LN, VL, YV, FC
 
