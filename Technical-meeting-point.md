@@ -2,7 +2,7 @@
 
 ## Planification
 
-### New milestone: ToolShed related (03/11/2017)
+### New milestone: ToolShed update (03/11/2017)
 
 * General issues (will remain opened for new components and updates)
   * #40: Add tests block for each components
@@ -15,9 +15,9 @@
   * #49: Link2reactome: error when web-service is unavailable
   * #40: Add tests block for each components   
 
-### New component: Selection and annotation by tissue expression HPA
+### New component: Selection and annotation by tissue expression HPA (to be planned after TS update milestone)
 
-### Interactive tours
+### Interactive tours  (to be planned after TS update milestone)
 
 ### Other issues
 
