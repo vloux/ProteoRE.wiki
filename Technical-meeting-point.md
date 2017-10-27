@@ -15,9 +15,11 @@
   * #49: Link2reactome: error when web-service is unavailable
   * #40: Add tests block for each components   
 
-### New component: Selection and annotation by tissue expression HPA (to be planned after TS update milestone)
 
-### Interactive tours  (to be planned after TS update milestone)
+### New milestone: Version 1  (date to plan after "TS update" milestone)
+#### New component: Selection and annotation by tissue expression HPA 
+
+#### Interactive tours  (to be planned after TS update milestone)
 
 ### Other issues
 
