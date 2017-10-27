@@ -21,7 +21,7 @@
 
 #### Interactive tours  (to be planned after TS update milestone)
 
-### Other issues
+### Other issues to plan
 
 * To be discussed 
   * #55: Create ID converter source file
