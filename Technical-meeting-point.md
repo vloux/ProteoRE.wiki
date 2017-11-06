@@ -1,3 +1,33 @@
+# Monday, November 6th 2017
+
+## ToolShed update
+
+* Components content are ready to upload to ToolShed
+  * [#26](https://github.com/ifb-git/ProteoRE/issues/26): Added an option for removing duplicated entries in input of goProfiles component
+  * [#49](https://github.com/ifb-git/ProteoRE/issues/49): If Reactome curl returns non-json result, print error message to output file
+* TODO: 
+  * validate components name as the name of repositories are unable to change
+  * test Expression from RNAseq/ab-based data component [#56](https://github.com/ifb-git/ProteoRE/issues/56)
+
+## Version 1 milestone
+
+* [#55](https://github.com/ifb-git/ProteoRE/issues/55): Automize creating and updating source file for ID Converter component 
+  * Source files have no headers: check if the number of columns is correct (22 columns) and check the format of some columns that have special format (GO, ENSG,...)
+* [#57](https://github.com/ifb-git/ProteoRE/issues/57): New component "Selection and annotation by tissue expression (HPA)"
+* [#54](https://github.com/ifb-git/ProteoRE/issues/54): Interactive tours
+  * An update of migale's Galaxy is planned this week
+  * Check again the jQuerySelector method
+  * Ask the Galaxy community
+
+## Other points
+
+* Sub-section of Tool section in Galaxy interface
+  * Remove all the section to see if the interface changes 
+  * Discuss with Sandra
+* Discuss with Lisa about the plan of her components
+
+***
+
 # Wednesday, October 25th 2017
 
 ## Planification
@@ -5,15 +35,15 @@
 ### New milestone: ToolShed update (03/11/2017)
 
 * General issues (will remain opened for new components and updates)
-  * #40: Add tests block for each components
-  * #43: License and copy right
-  * #52: ToolShed
+  * [#40](https://github.com/ifb-git/ProteoRE/issues/40): Add tests block for each components
+  * [#43](https://github.com/ifb-git/ProteoRE/issues/43): License and copy right
+  * [#52](https://github.com/ifb-git/ProteoRE/issues/52): ToolShed
 
 * Issues to be solved
-  * #26: GOprofiles: remove duplicated entries
-  * #27: GOprofiles dependencies
-  * #49: Link2reactome: error when web-service is unavailable
-  * #40: Add tests block for each components   
+  * [#26](https://github.com/ifb-git/ProteoRE/issues/26): GOprofiles: remove duplicated entries
+  * [#27](https://github.com/ifb-git/ProteoRE/issues/27): GOprofiles dependencies
+  * [#49](https://github.com/ifb-git/ProteoRE/issues/49): Link2reactome: error when web-service is unavailable
+  * [#40](https://github.com/ifb-git/ProteoRE/issues/40): Add tests block for each components   
 
 
 ### New milestone: Version 1  (date to plan after "TS update" milestone)
@@ -24,18 +54,18 @@
 ### Other issues to plan
 
 * To be discussed 
-  * #55: Create ID converter source file
+  * [#55](https://github.com/ifb-git/ProteoRE/issues/55): Create ID converter source file
 
 * Related to Lisa
-  * #12: topGO: GUI 
-  * #14: Visualization
-  * #41: plug-in (visualization) works on local instance but not on migale
+  * [#12](https://github.com/ifb-git/ProteoRE/issues/12): topGO: GUI 
+  * [#14](https://github.com/ifb-git/ProteoRE/issues/14): Visualization
+  * [#41](https://github.com/ifb-git/ProteoRE/issues/41): plug-in (visualization) works on local instance but not on migale
 
 * Other enhancement
-  * #20: ID converter: map other species ID
-  * #13: for components using Annotation package: add more species
-  * #21: Numerical input fields
-  * #23: Jvenn display %
+  * [#20](https://github.com/ifb-git/ProteoRE/issues/20): ID converter: map other species ID
+  * [#13](https://github.com/ifb-git/ProteoRE/issues/13): for components using Annotation package: add more species
+  * [#21](https://github.com/ifb-git/ProteoRE/issues/21): Numerical input fields
+  * [#23](https://github.com/ifb-git/ProteoRE/issues/23): Jvenn display %
   
 
 ***
