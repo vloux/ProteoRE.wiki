@@ -9,7 +9,7 @@
   * validate components name as the name of repositories are unable to change
   * test Expression from RNAseq/ab-based data component [#56](https://github.com/ifb-git/ProteoRE/issues/56)
 
-## Version 1 milestone
+## Version 1 milestone (date goal : end of november)
 
 * [#55](https://github.com/ifb-git/ProteoRE/issues/55): Automize creating and updating source file for ID Converter component 
   * Source files have no headers: check if the number of columns is correct (22 columns) and check the format of some columns that have special format (GO, ENSG,...)
