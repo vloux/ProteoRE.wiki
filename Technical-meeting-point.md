@@ -1,3 +1,20 @@
+# Monday, November 27th 2017
+
+## ToolShed update
+
+* 6 components available on Main ToolShed under proteore user name
+* Add to old repositories' description the links to proteore's 
+
+## Other 
+
+* IDconverter source file creation: sync on migale server -> modify ID Converter component to fit with it
+* New component "Selection and Annotation HPA": level and reliability options are required 
+* How to manage with .loc file in ToolShed/GitHub
+* Lisa updated topGO -> ToolShed
+* Change test-data of Jvenn by biological data 
+
+***
+
 # Monday, November 6th 2017
 
 ## ToolShed update
