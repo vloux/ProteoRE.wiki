@@ -1,3 +1,26 @@
+# Wednesday, February 28th 2018
+
+## proteore.org Galaxy instance tools setup 
+
+* topGO execution error -> session info from dev and proteore instance
+* expression levels by tissue .loc file setup
+* upload clusterProfiler to ToolShed 
+
+* install tools from GalaxyP
+* reorganise tool's sections
+* users: allow anonymous users with limit 
+
+## Training & Tutorials
+
+* build galaxy pages
+* put Maud's dataset to shared data
+
+## Biomarker selection 
+
+* peptide atlas component: after proteore release
+
+***
+
 # Monday, November 27th 2017
 
 ## ToolShed update
