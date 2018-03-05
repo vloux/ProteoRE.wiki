@@ -1,3 +1,30 @@
+# Monday, March 5th 2018
+
+## Proteore.org infrastructure: OK
+
+## Tools
+
+* goProfiles: bugs -> check packages version
+* Reactome: add in help section the explaination of invalid IDs file
+* Tools for biomarker selection
+  * Retrieve info from HPA #71
+  * Retrieve info from nextprot
+  * Retrieve info from Peptideatlas 
+
+* Tool panel: organise section and sub-section #73
+
+* Change component's name -> update ToolShed  
+
+## Homepage & Logo 
+
+-> Yves's document
+
+## Workflow & Tutorials
+
+-> When proteore.org tools are stable
+
+***
+
 # Wednesday, February 28th 2018
 
 ## proteore.org Galaxy instance tools setup 
