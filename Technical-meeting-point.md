@@ -1,3 +1,38 @@
+# Monday, March 12th 2018
+
+## Proteore.org infrastructure: 
+- Activate "impersonate user" to facilitate history sharing for admin -> done
+
+## Tools
+
+- Issue #83 : fixed on the dev. To test and validate (Yves) before deployment (Lien)
+- Issue #82 : small changes on legend, default … -> LN
+## Homepage & Logo 
+- Change homepage point 2 of user registration that mention taht a mail will be sent when an account is created. ->VL
+- Lien suggest a modification for the Proteore Logo -> she makes a proposition
+
+## Workflow & Tutorials
+- Change Lacombe's file name (remove _OK) -> Done
+- Give Yves  modification rights on the data library -> Done
+- Add Jvenn example files (Lien)
+
+- Workflow & Tutos in progress
+
+ Proteore.org freeze : **TODAY**
+As son as it is freezed, Yves will construct workflow & tutorials.
+
+# Other points :
+- retrieve  expression from HPA : component speciefed, developped & deployed on dev. Once validated by Yves; can be deposited on TS and deployed on proteore.org #71 
+- Peptide Atlas : Yves will send spec this week (new issue)
+
+- database update policy :
+  - #84 mention database version in ech tool
+  - What policy for database update ? Frequency ? Test the procedure for Nextprot & Uniprot. How to automatize ?
+
+
+***
+
+
 # Monday, March 5th 2018
 
 ## Proteore.org infrastructure: OK
