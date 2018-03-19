@@ -1,3 +1,29 @@
+# Monday, March 19th 2018
+
+## Issues
+
+* Add expression data to your protein list: there is 1 comment character "#" existing in file which caused missing information -> modified comment character when read file: OK
+  * Check if we can define the comment character using regular expression "^#" or keep non comment character 
+
+* ID Converter: truncated output -> modified quote character in read file function: OK
+
+* New component Retrieve MS-based information (Peptide Atlas): OK
+  * Update source files: not all information from Peptide Atlas is available in Nextprot -> query from Peptide Atlas (once per year)
+  * Update script based on updated source files
+  * Update user doc
+
+* Add Mucilli and Bredberg dataset to shared data proteore.org: Done
+
+* Issue of shared data permission: OK ? 
+
+## Near future issues
+
+* Create Galaxy page for tutorials
+
+* Galaxy data manage
+
+***
+
 # Monday, March 12th 2018
 
 ## Proteore.org infrastructure: 
