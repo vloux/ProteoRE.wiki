@@ -16,6 +16,10 @@
 
 * Issue of shared data permission: OK ? 
 
+## Proteore.org
+
+To be updated after Yves's tests 
+
 ## Near future issues
 
 * Create Galaxy page for tutorials
