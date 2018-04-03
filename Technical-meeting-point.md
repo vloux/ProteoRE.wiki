@@ -1,3 +1,40 @@
+# Monday, April 3d 2018
+
+## Issues
+
+### proteore Release 
+
+* Workflow built by Yves -> Ok  ( https://github.com/ifb-git/ProteoRE/issues/76 ) :
+** Step 1 : import dataset
+** Stpe 2 : run workflow
+
+### Reactome ( https://github.com/ifb-git/ProteoRE/issues/65 ) :
+* Lien makes the mdoification and commit it to TS
+* Lien trying to produce the file only when needed (after release)
+
+### clusterProfiler ( https://github.com/ifb-git/ProteoRE/issues/101 )
+* Component Ok
+* Improve user doc section @ from submission (Flo). Once done, to update in TS
+* Layout of the graph to be improved. *Non blocking*
+
+### Tuto ( https://github.com/ifb-git/ProteoRE/issues/77 )
+* Yves will write it as a ppt
+* Lien will try to "convert it" in a Galaxy page
+
+### galaxy usage :
+* VL see how to transfer the rights to Yves
+
+## Release communication :
+* IFB (Victoria)
+* Migazette
+* Société Française de Protéomique
+
+
+## Next steps :
+* Update Policy : frequency, tools, docs
+* David C. should be recruited on May 2nd
+* Tow tools form Peptide Atlas to be prototyped https://github.com/ifb-git/ProteoRE/issues/102
+
 # Monday, March 19th 2018
 
 ## Issues
