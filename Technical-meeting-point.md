@@ -5,8 +5,8 @@
 ### proteore Release 
 
 * Workflow built by Yves -> Ok  ( https://github.com/ifb-git/ProteoRE/issues/76 ) :
-** Step 1 : import dataset
-** Stpe 2 : run workflow
+    * Step 1 : import dataset
+    * Stpe 2 : run workflow
 
 ### Reactome ( https://github.com/ifb-git/ProteoRE/issues/65 ) :
 * Lien makes the mdoification and commit it to TS
