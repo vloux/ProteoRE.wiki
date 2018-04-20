@@ -1,3 +1,20 @@
+# Monday, April 20th 2018
+
+## Issues
+
+### proteore Release 
+* V1.0 progress : 
+  * Tutorial Ok, some last modifications to perform (english…).
+  * Proteore user owner of the tutorial. All members of the team can now modify the tuto pages
+  * YV will contact Victoria (IFB) to see howto announce the v1.0
+  * V1.0 released !! 🥇 👍 
+
+* Data Management :
+   * Lien will study the data mangers to see if / how we can use it to distribute the data needeed by our tools.
+
+
+
+
 # Monday, April 3d 2018
 
 ## Issues
