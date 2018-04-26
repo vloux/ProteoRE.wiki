@@ -33,6 +33,8 @@
 
 * <test> block [#40](https://github.com/ifb-git/ProteoRE/issues/40): update for V1 tools and close
 
+* Unable to enter number [#21](https://github.com/ifb-git/ProteoRE/issues/21): possible to fix galaxy source code and make pull request => not priority 
+
 ## Manuscript
 Draft tool development process/method
 
