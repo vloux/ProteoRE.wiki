@@ -2,36 +2,36 @@
 
 ## Issues
 
-* proteore.org site ranking and usage statistics: add proteore.org link on IFB website..
+* proteore.org site ranking and usage statistics [#106](https://github.com/ifb-git/ProteoRE/issues/106): proteore.org link on IFB website..
 
-* Galaxy Data Management #105 
+* Galaxy Data Management [#105](https://github.com/ifb-git/ProteoRE/issues/105) 
   * Update of R packages: 
     * Data packages: only updated data but same structure => no problem to update => generally once per year, or when there is big update
     * Other (functional) packages: test the tool with updated version, if problem, go back to old version
   * Databases: check CustomProDB tool (Admin menu -> Data -> Local data)
-  * Add links of post-process issues to the table (#93, #86, #55, #20, #13)
+  * Add links of post-process issues to the table ([#93](https://github.com/ifb-git/ProteoRE/issues/93), [#86](https://github.com/ifb-git/ProteoRE/issues/86), [#85](https://github.com/ifb-git/ProteoRE/issues/55), [#20](https://github.com/ifb-git/ProteoRE/issues/20), [#13](https://github.com/ifb-git/ProteoRE/issues/13))
   * Peptide atlas: specific QUERY system instead of REST API
 
-* Output format #103
+* Output format [#103](https://github.com/ifb-git/ProteoRE/issues/103)
   Unified to tabular
 
 * Retrieve ms-based data from peptide atlas
   * Test peptide version
-  * Source file building #93: link to #105 and close
-  * Define names for 2 versions and user docs #90
+  * Source file building [#93](https://github.com/ifb-git/ProteoRE/issues/93): link to [#105](https://github.com/ifb-git/ProteoRE/issues/105) and close
+  * Define names for 2 versions and user docs [#90](https://github.com/ifb-git/ProteoRE/issues/90)
 
 * clusterProfiler: graphical output layout 
 
-* goProfiles and topGO dependencies in dev-instance #97: to test
+* goProfiles and topGO dependencies in dev-instance [#97](https://github.com/ifb-git/ProteoRE/issues/97): to test
 
-* Pull request goprofiles to bioconda github #89
+* Pull request goprofiles to bioconda github [#89](https://github.com/ifb-git/ProteoRE/issues/89)
   * Anaconda channel owner: Lien => how to manage it
   * New version of goprofiles
   * Problem with CircleCI
 
-* topGO: add proteome reference background by users => similar to clusterProfiler
+* topGO: add proteome reference background by users [#62](https://github.com/ifb-git/ProteoRE/issues/62) => similar to clusterProfiler
 
-* <test> block: update for V1 tools and close
+* <test> block [#40](https://github.com/ifb-git/ProteoRE/issues/40): update for V1 tools and close
 
 ## Manuscript
 Draft tool development process/method
