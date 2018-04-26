@@ -1,4 +1,44 @@
-# Monday, April 20th 2018
+# Thursday, April 26th 2018
+
+## Issues
+
+* proteore.org site ranking and usage statistics: add proteore.org link on IFB website..
+
+* Galaxy Data Management #105 
+  * Update of R packages: 
+    * Data packages: only updated data but same structure => no problem to update => generally once per year, or when there is big update
+    * Other (functional) packages: test the tool with updated version, if problem, go back to old version
+  * Databases: check CustomProDB tool (Admin menu -> Data -> Local data)
+  * Add links of post-process issues to the table (#93, #86, #55, #20, #13)
+  * Peptide atlas: specific QUERY system instead of REST API
+
+* Output format #103
+  Unified to tabular
+
+* Retrieve ms-based data from peptide atlas
+  * Test peptide version
+  * Source file building #93: link to #105 and close
+  * Define names for 2 versions and user docs #90
+
+* clusterProfiler: graphical output layout 
+
+* goProfiles and topGO dependencies in dev-instance #97: to test
+
+* Pull request goprofiles to bioconda github #89
+  * Anaconda channel owner: Lien => how to manage it
+  * New version of goprofiles
+  * Problem with CircleCI
+
+* topGO: add proteome reference background by users => similar to clusterProfiler
+
+* <test> block: update for V1 tools and close
+
+## Manuscript
+Draft tool development process/method
+
+------
+
+# Friday, April 20th 2018
 
 ## Issues
 
