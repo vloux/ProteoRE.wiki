@@ -1,3 +1,13 @@
+# Monday, May 28th 2018
+
+* github rights : solved by chmod -R 775 on .git/
+* Id_converter : put it on proteore.org with the new version of the database and toolshed
+* filter by keywords or value : [#109](https://github.com/ifb-git/ProteoRE/issues/109)
+* number of MS/MS observed on a tissue (peptideatlas) : waiting for the data public policy agreement
+* proteore perspective : new visualization tools for differential expressed data (volcano plot, heatmap, ...)
+
+------
+
 # Thursday, April 26th 2018
 
 ## Issues
