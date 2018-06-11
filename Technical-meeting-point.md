@@ -1,4 +1,4 @@
-#Monday, June 11th 2018
+# Monday, June 11th 2018
 
 * data manager : developpement fini par Lien, à tester. A moyen terme, utilisation du data manager (mise à jour des fichiers de références pour les outils etc)
 * Id_converter : Les fichiers ont été mis à jours : (ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/idmapping/by_organism/HUMAN_9606_idmapping_selected.tab, ftp://ftp.nextprot.org/pub/current_release/ac_lists/nextprot_ac_list_all.txt). Comparer les résultats de conversion d'Id en se basant sur le fichier mapping de nextprot : ftp://ftp.nextprot.org/pub/current_release/mapping/nextprot_geneid.txt .
