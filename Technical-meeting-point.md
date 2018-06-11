@@ -1,3 +1,12 @@
+#Monday, June 11th 2018
+
+* data manager : developpement fini par Lien, à tester. A moyen terme, utilisation du data manager (mise à jour des fichiers de références pour les outils etc)
+* Id_converter : Les fichiers ont été mis à jours : (ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/idmapping/by_organism/HUMAN_9606_idmapping_selected.tab, ftp://ftp.nextprot.org/pub/current_release/ac_lists/nextprot_ac_list_all.txt). Comparer les résultats de conversion d'Id en se basant sur le fichier mapping de nextprot : ftp://ftp.nextprot.org/pub/current_release/mapping/nextprot_geneid.txt .
+* Pathview : mettre en place une première version de l'outil où l'utilisateur rentre le(s) pathway(s) d'intéret par nom ou id (ex : name : "Insulin resistance - Homo sapiens (human)", id : "hsa04931"). Par la suite, potentielle évolution en ajoutant un tableau de référence entre les geneID et les pathway pour rechercher automatiquement les pathways concernés par la liste de geneID rentrée par l'utilisateur (http://rest.kegg.jp/list/pathway/hsa).
+* Use case : datasets (hepatic vs sain), voir pour la représentation dynamique d'expression différentielle sous forme de volcano plot interactif (graph dynamic, javascript).
+* formation à Grenoble en septembre/octobre : prise en main de galaxy, tuto protéore etc. Voir pour poser une date.
+------
+
 # Monday, May 28th 2018
 
 * github rights : solved by chmod -R 775 on .git/
