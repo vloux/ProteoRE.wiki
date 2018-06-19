@@ -1,3 +1,13 @@
+# Tuesday, June 19th 2018
+
+* data manager : developpement fini par Lien, à tester. Voir pour mettre à jour le fichier ref de id_converter
+* Id_converter  : vérifier les ID nextprot sans équivalent avec uniprot. Voir pour mettre à jour le toolshed si nécessaire. Voir pour mettre à jour le fichier ref avec le data manager [#112](https://github.com/ifb-git/ProteoRE/issues/112)
+* Pathview : changer les noms des dataset output. Mettre le fichier ref en .loc (à terme utiliser le data manager). Créer des tests locaux pour vérifier l'outil (Rscript + xml) avec planemo. [#115](https://github.com/ifb-git/ProteoRE/issues/115)
+* volcanoplot et autres visualisations de données d'expression différentielles : Voir ce qu'il est possible de faire sur galaxy (exemple : Trackster (javascript )), Florence doit fournir des données pour tester. 
+* Poser une date pour la formation ProteoRE à Grenoble en septembre/octobre.
+
+------
+
 # Monday, June 11th 2018
 
 * data manager : developpement fini par Lien, à tester. A moyen terme, utilisation du data manager (mise à jour des fichiers de références pour les outils etc)
