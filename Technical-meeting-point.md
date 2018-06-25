@@ -3,7 +3,7 @@
 * **ID_converter** : Script pour génerer un nouveaux fichier de ref à partir de HUMAN_9606_idmapping.dat au lieu de HUMAN_9606_idmapping_selected.tab - [link](ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/idmapping/by_organism/)
 * **Pathview** : corriger le problème de geneID non mappés sur les pathways KEGG (historique d'Yves), vérifier la convertion des uniprot ID vers les geneID, améliorer le code XML de façon générale : From_data_table etc
 * **Proteomics differential analysis** : version précoce de heatmap sur dev migale, réalisé avec plotly et heatmaply dans R, corriger les problèmes de fichier sortis, actuellement il y a des problèmes avec le html et le jpg. 
-* **documentation proteore.org** : sources utilisés, fréquence des majs, version banque etc. -> création d'une issue
+* **documentation proteore.org** : sources utilisés, fréquence des majs, version banque etc : [issue_117](https://github.com/ifb-git/ProteoRE/issues/117)
 * reprendre l'outil developpé par Lysa pour la visualisation d'interactome : [visualize_interactome](https://github.com/ifb-git/ProteoRE/tree/master/visualize_interactome)
 
 
