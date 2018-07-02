@@ -1,3 +1,11 @@
+# Monday, July 2th 2018
+
+* **Cluster profiler** : créer un message d'erreur clair pour l'utilisateur lorsque les champs sont mal renseignés, plus particulièrement la colonne contenant les ids uniprotAC pour le jeux background.
+* **mus musculus** : inclure le fichier ref mus musculus et adapter les intefaces des différents outils concernés
+* **Pathview** : Inclure une étape intermédaire qui informe des pathways concernés par les ids entrés, ce qui permet d'avoir un aspect exploratoire du jeu de données testé (summary csv : liste des pathways contenant des ids d'intérêts).
+* **nextprot id** : mettre à jour le fichier id_mapping contenant les ids nextprot (outil id_converter)
+------
+
 # Monday, June 25th 2018
 * **data manager** : vérifier que la version de Lien est bien fonctionnelle, voir pour tester sur le futur fichier de ref d'ID_converter 
 * **ID_converter** : Script pour génerer un nouveaux fichier de ref à partir de HUMAN_9606_idmapping.dat au lieu de HUMAN_9606_idmapping_selected.tab - [link](ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/idmapping/by_organism/)
