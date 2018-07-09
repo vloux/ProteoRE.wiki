@@ -1,3 +1,14 @@
+# Monday, July 9th 2018
+
+* voir pour une méthode pérenne de versionning des outils
+* **Pathview** : ajouter un message pour indiquer l'autocompletion des noms des pathways, voir pour passer en paramètre une valeur récupérée dans un loc file.
+* **Topgo, goprofile** : Vérifier les ids à convertir et ajouter un message d'erreur lorque les ids ne sont pas ceux attendus.
+* **peptide atlas** (number of MS/MS in a tissue) : mettre à jour l'outil (data table, locfile) avant de le mettre sur le toolshed
+* **heatmap tool** : Yves et Florence doivent tester
+* **visual_interactome** (outil de Lisa) : Voir pour régler les problèmes de dépendances.
+
+------
+
 # Monday, July 2th 2018
 
 * **Cluster profiler** : créer un message d'erreur clair pour l'utilisateur lorsque les champs sont mal renseignés, plus particulièrement la colonne contenant les ids uniprotAC pour le jeux background.
