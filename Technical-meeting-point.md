@@ -1,3 +1,15 @@
+# Monday, july 23th 2018 
+
+* **source files** : vérifier l'origine des fichiers suivant : "result_nextprot.txt", "HPA.normal.RData", "HPA.rnaTissue.RData". Voir avec Florence pour les Rdata, [#86](https://github.com/ifb-git/ProteoRE/issues/86) pour le fichier nextprot.
+* **pathview** : voir si la version v1.18.0 de KEGGREST disponible sur conda est suffisante (par rapport à la 1.20.0). Diviser l'outil en deux, un exploratoire pour voir les pathways les plus concernés par la liste d'ids entrés (keggrest) et un autre pour mapper les ids sur des pathways défini (pathview) en prenant en compte (ou pas) des données d'expression quantitative.
+* **number of MS/MS observations in a tissue** : pre-process des fichiers source pour gagner du temps d'execution, actuellement trop long. Voir pour le faire directement à partir du data manager.
+* **page d'acceuil proteore** : voir pour mettre les data sources dans le menu aide
+* **release proteore** : mettre à jour "Filter by keywords or numerical value", "id_converter","top go", "go profiles", "cluster profiles" et "number of MS/MS observations in a tissue" en prenant la date comme numéro de version.
+* **visualization charts** : tester ce qu'il est possible de faire, notamment au niveau des histogrammes.
+* **visual_interactome** (outil de Lisa) : voir ce qu'il est possible de faire avec l'outil et répertorier les problèmes associés.
+
+------
+
 # Monday, July 9th 2018
 
 * voir pour une méthode pérenne de versionning des outils
