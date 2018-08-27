@@ -1,3 +1,17 @@
+# Monday, august 27th 2018
+
+* **page d'accueil proteore** : lien vers la page data sources, lien vers la page de l'actu proteore (salon, posters, etc) à mettre en ligne lots de la nouvelle release
+* **tests des visualisations** : jeux de données pour tester plus en profondeur les outils de base pour créer des histogrammes. Tester la visualisation de cytoscape et définir l'orientation de la visualisation développée par Lisa.
+* **release proteore** : attente des retours sur les outils à tester, mettre à jour "Filter by keywords or numerical value", "id_converter","top go", "go profiles", "cluster profiles", ajouter "number of MS/MS observations in a tissue","find pathways (keggrest)" et "pathway mapping (pathview)"
+* **proteore beta tools** : ajouter heatmap lorsque la version beta est finie
+* **outils à tester** : 
+  - find pathways : script fait à partir de celui de Florence (keggrest)
+* **problèmes de dépendances de topgo et goprofile** : voir quel est exactement le problème (version R 3.4.1) et si changer le format des images (png) peut résoudre le problème (David et Florence).
+* **visualize interactome** : créer une issue, fonctionne uniquement en local
+* **communication** : prendre contact avec David Clements
+* **formation** : définir le contenu de la formation (prise en main de Galaxy, utilisation proteore), le publique visé, les lieux de la formation et la date.
+* **ProteomX** : définir une date de rencontre, 27/09/18 ou 02/10/18 ? 
+
 # Wednesday, august 22th 2018
 
 * **page d'accueil proteore** : lien vers la page data sources, lien vers la page de l'actu proteore (salon, posters, etc)
