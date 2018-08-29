@@ -12,6 +12,7 @@
 * **formation** : définir le contenu de la formation (prise en main de Galaxy, utilisation proteore), le publique visé, les lieux de la formation et la date.
 * **ProteomX** : définir une date de rencontre, 27/09/18 ou 02/10/18 ? 
 * **mettre à jour proteore.org** : passer en version 18.05 (17.09 actuellement)
+* **outils mis à jour sur proteore.org** : faire la doc et améliorer l'interface.
 
 # Wednesday, august 22th 2018
 
