@@ -3,6 +3,7 @@
 * **problèmes de dépendances de topgo et goprofile** : Problème lié à planemo, essayer de voir si une mise à jour de planemo corrige le problème.
 * **id converter** : species Human et Mus musculus deja présente
 * **outils go** : ajouter l'option mus musculus et corriger les problèmes de graphiques vierges, probablement dû à des problèmes de dépendances.
+* **Workflow proteore** : mettre à jour le workflow proteore
 * **Documentation et interface** : Yves et Florence doivent voir avec David pour finaliser l'interface des outils en beta test ainsi que faire les documentations.
 * **heatmap tool** : voir les outils et visualizations existants sur galaxy, voir si une modification de l'outils de base est faisable et utile (pull request). Tests possible sur use.galaxy.eu
 * **cystoscape** : Tester la rapidité de cytoscape et visual interactome avec différents jeux de données (voir le nombre de noeuds gérés etc)
