@@ -1,4 +1,4 @@
-# Monday, september 03/09/18
+# Monday, september 03th 2018
 
 * **problèmes de dépendances de topgo et goprofile** : Problème lié à planemo, essayer de voir si une mise à jour de planemo corrige le problème.
 * **id converter** : species Human et Mus musculus deja présente
