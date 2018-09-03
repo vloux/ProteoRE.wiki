@@ -1,3 +1,15 @@
+# Monday, september 03/09/18
+
+* **problèmes de dépendances de topgo et goprofile** : Problème lié à planemo, essayer de voir si une mise à jour de planemo corrige le problème.
+* **id converter** : species Human et Mus musculus deja présente
+* **outils go** : ajouter l'option mus musculus et corriger les problèmes de graphiques vierges, probablement dû à des problèmes de dépendances.
+* **Documentation et interface** : Yves et Florence doivent voir avec David pour finaliser l'interface des outils en beta test ainsi que faire les documentations.
+* **heatmap tool** : voir les outils et visualizations existants sur galaxy, voir si une modification de l'outils de base est faisable et utile (pull request). Tests possible sur use.galaxy.eu
+* **Deadline release 1.2** : Prévoir la release 1.2 de proteore.org pour début octobre, faire un milestone sur github (modifier celui existant proteore 2.0)
+* **Data table path** : faire en sorte qu'il n'y ai pas besoin de modifier le chemin des data tables manuellement pour les outils installés à partir du toolshed. Le but étant d'intaller un outil en un clique et qu'il soit fonctionnel directement. (à l'exeption des outils utilisant un data manager) 
+* **RDV ProteomX** : le 27/09/18 sur Paris, potentiellement à Pasteur (7 personnes)
+
+
 # Monday, august 27th 2018
 
 * **page d'accueil proteore** : lien vers la page data sources, lien vers la page de l'actu proteore (salon, posters, etc) à mettre en ligne lots de la nouvelle release
