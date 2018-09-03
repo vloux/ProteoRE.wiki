@@ -5,6 +5,7 @@
 * **outils go** : ajouter l'option mus musculus et corriger les problèmes de graphiques vierges, probablement dû à des problèmes de dépendances.
 * **Documentation et interface** : Yves et Florence doivent voir avec David pour finaliser l'interface des outils en beta test ainsi que faire les documentations.
 * **heatmap tool** : voir les outils et visualizations existants sur galaxy, voir si une modification de l'outils de base est faisable et utile (pull request). Tests possible sur use.galaxy.eu
+* **cystoscape** : Tester la rapidité de cytoscape et visual interactome avec différents jeux de données (voir le nombre de noeuds gérés etc)
 * **Deadline release 1.2** : Prévoir la release 1.2 de proteore.org pour début octobre, faire un milestone sur github (modifier celui existant proteore 2.0)
 * **Data table path** : faire en sorte qu'il n'y ai pas besoin de modifier le chemin des data tables manuellement pour les outils installés à partir du toolshed. Le but étant d'intaller un outil en un clique et qu'il soit fonctionnel directement. (à l'exeption des outils utilisant un data manager) 
 * **RDV ProteomX** : le 27/09/18 sur Paris, potentiellement à Pasteur (7 personnes)
