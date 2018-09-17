@@ -1,3 +1,29 @@
+# Monday, september 17th 2018
+
+* **Mise à jour officielle d'outils** : 
+  * id_converter
+  * filter_by_keywords or numerical value
+  * number of MS/MS observations in a tissue (from Peptide Atlas)
+  * kegg pathway coverage
+  * go profile
+* **Changement nom d'outils**:
+  * Compute KEGG pathways coverage using KEGG REST api -> KEGG pathways coverage
+  * Retrieve tissue-specific expression data - from HPA (Human Protein Atlas) - no input required -> Retrieve tissue-specific expression data
+* **TopGo** : test package org.at.tair.db at et ajout nom d'espèce dnas le menu déroulant
+* **cluster profiler** : voir les problèmes de fichiers output (graph), mettre en option le barplot, dotplot par défaut
+* **KEGG pathway mapping** : 
+  * ajouter le "rat" dans les espèces disponibles
+  * partager historique pour les données d'expressions
+  * gérer les nombres décimaux avec "." ou "," -> output en conséquence
+  * gérer les "", "NA" et 0 pour les données d'expressions
+* **Heatmap from uto table** : faire la doc, partager historique, harmoniser input
+* **Heatmap w4m** : partager historiques avec les 3 inputs nécessaires
+* **Harmonisation** : 
+  * ne pas afficher les warnings 
+  * mettre les mêmes input partout pour les colonnes ("c")
+  * mettre le séparateur "," partout pour les copier/coller de numéro d'accesion etc
+
+
 # Monday, september 03th 2018
 
 * **problèmes de dépendances de topgo et goprofile** : Problème lié à planemo, essayer de voir si une mise à jour de planemo corrige le problème.
