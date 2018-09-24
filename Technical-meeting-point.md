@@ -4,7 +4,7 @@
 * **ID KEGG** : ajouter comme format d'input ID-KEGG dans les deux outils kegg (mapping et identification)
 * **kegg pathway identification and coverage** : régler le problème de coverage (item 55 historique partagé par Yves), changement de nom pour "kegg pathway identification and coverage"
 * **harmoniser les fichiers output** : mettre tous les fichiers txt, tab et csv en tsv. Ne pas ajouter l'extension du fichier (.tsv) dans le nom des dataset car galaxy l'ajoute automatiquement lors du téléchargement.
-* **Top** : Permettre à l'utilisateur de renseigner son propre jeux de gènes background pour l'enrichissement de termes GO.
+* **TopGo** : Permettre à l'utilisateur de renseigner son propre jeux de gènes background pour l'enrichissement de termes GO.
 * **KEGG pathway mapping** : mieux définir les inputs (fold change), utiliser un seul champ pour le renseignement des colonnes avec des données fold change d'expressions (ex : "c2,c5,c6")
 * **Librairie proteore** : créer une librairie (user proteore) pour mettre en commun les datasets nécessaires pour tester les outils.
 * **tuto workflow** : mettre à jour le tuto use case 1 et ajouter le tuto d'Yves.
