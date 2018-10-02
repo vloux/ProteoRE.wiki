@@ -1,10 +1,12 @@
-#Tuesday, october 02th 2018
+# Tuesday, october 02th 2018
+
 * **kegg tools** : finaliser les deux outils kegg pour la release
     * kegg pathway identification and coverage : KEGG gene ID seulement en input, faire la doc en conséquence
     * kegg pathway mapping : changer le nom pour kegg pathway visualization, mettre les graphs  output dans un dataset collection, finaliser l'interface et la doc, dans l'ideal ajouter les KEGG ID en input.
 * **harmoniser les fichiers output** : mettre tous les fichiers txt, tab et csv en tsv. Ne pas ajouter l'extension du fichier (.tsv) dans le nom des dataset car galaxy l'ajoute automatiquement lors du téléchargement.
 * **TopGo** : Permettre à l'utilisateur de renseigner son propre jeux de gènes background pour l'enrichissement de termes GO.
 * reserver une salle pour la training session
+
 # Monday, september 24th 2018
 * **beta tools** : supprimer de proteore, revenir à l'ancien fonctionnement en testant les outils sur dev-Migale
 * **id_converter** : lister les formats d'id disponibles pour l'homme et la souris, retirer OMIM de la souris
