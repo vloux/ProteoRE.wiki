@@ -1,3 +1,13 @@
+# Monday, october 15th 2018
+
+* mettre topGO et cluster profiler sur proteore (beta tools)
+* **harmonisation** : accepter les copier/coller à partir d'output d'outils web ou de feuille excel dans les input (expace, tab, \n separated), mettre tous les fichiers textes output en .tsv
+* **TopGO** : ajouter l'option jeu de données background
+* source de l'outils NG-CHM heatmap
+* **data manager** : ajouter la création des fichiers refs pour id_converter.
+* **kegg tools** : tester les outils keggs avant la release
+
+
 # Tuesday, october 02th 2018
 
 * **kegg tools** : finaliser les deux outils kegg pour la release
