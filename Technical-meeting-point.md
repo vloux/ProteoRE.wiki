@@ -6,6 +6,7 @@
 * source de l'outils NG-CHM heatmap
 * **data manager** : ajouter la création des fichiers refs pour id_converter.
 * **kegg tools** : tester les outils keggs avant la release
+* renommer les outils
 
 
 # Tuesday, october 02th 2018
