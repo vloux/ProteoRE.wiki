@@ -1,3 +1,10 @@
+# Monday, october 22th 2018
+
+* **data manager** : création des fichiers refs pour id_converter fonctionnel, **id converter** doit être modifier pour intégrer ces fichiers : un menu déroulant pour choisir l'espèce et un autre pour choisir la version du fichier ref.
+* **protein features** : régler le problème de fichier output avec plus de lignes, très certainement dû au "merge" des data.frame dans l'outil. 
+* **kegg_pathway_identification : on reste avec les KEGG ID pour l'instant, améliorer la documentation, voir pour faire un lien vers **id converter**
+* **kegg pathway visualization**  : régler le bug rencontré par Yves, problème avec les IDs en input
+
 # Monday, october 15th 2018
 
 * mettre topGO et cluster profiler sur proteore (beta tools)
