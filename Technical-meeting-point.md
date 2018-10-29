@@ -1,3 +1,14 @@
+# Monday october 29th 2018
+
+* copier test dataset (données partagées sur proteore) sur dev-migale
+* **kegg visualization** : refaire la doc et l'IHM, vérifier que l'outil accepte les décimales séparées par des "," ou des "."
+* mettre à jour le milestones pour la release 1.2
+* harmoniser la sélection d'espèce entre les outils et limiter à Human, mouse et rat.
+* mettre à jour les dépendances org.db (org.hs.eg.db etc) 3.5.0 -> 3.6.0
+* revoir la méthode de génération du fichier nextprot_result.txt, voir pour l'integrer au data manager.
+* Voir pour utiliser un outils heatmap ou améliorer l'outil existant.
+* Tester les outils avec le jeu de données "rat"
+
 # Monday, october 22th 2018
 
 * **data manager** : création des fichiers refs pour id_converter fonctionnel, **id converter** doit être modifier pour intégrer ces fichiers : un menu déroulant pour choisir l'espèce et un autre pour choisir la version du fichier ref.
