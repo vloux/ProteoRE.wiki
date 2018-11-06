@@ -1,3 +1,11 @@
+# Tuesday november 6th 2018
+
+- ajout de 2 beta testeurs pour les tests
+- **goprofiles** : mettre les details de l'erreur avec le package org.Rn.eg.db (3.5.0), voir pour mettre à jour Goprofiles sur anaconda cloud
+- replace each missing data by a "NA" for each tool.
+- harmonisation et vérification des outils (copy/paste, NA output, warnings, doc, tests, etc)
+- **formation**: semaine 11 à confirmer
+
 # Monday october 29th 2018
 
 * copier test dataset (données partagées sur proteore) sur dev-migale
