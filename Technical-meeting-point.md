@@ -1,3 +1,23 @@
+# Monday november 12th 2018
+
+- mettre toutes les cellules vides des tsv output en "NA" pour tous les outils
+- voir pour corriger le problème "PYTHONPATH"/python-future -> source conda
+- voir pour le problème de kegg visualization lié aux ressources (pb avec plus de 10 pathways).
+- **kegg pathway identification** : ajouter geneID en input
+- **kegg pathway visualization** : ajouter kegg ID en input
+- basculer les outils de dev-migale dans beta tools sur proteore.org
+- déposer la dernière version de goprofiles (1.44.0) sur bioconda (pull request)
+
+Dans un second temps : 
+- **heatmap** : tester et faire la doc
+- **interactome visual tool** : reprendre l'outil de visualisation développé par Lisa
+- **String visualization tool** : à prévoir
+
+Formation : 
+- **Grenoble** : 6-8 février 2019
+- **Paris** : 12-15 mars 2019
+
+
 # Tuesday november 6th 2018
 
 - ajout de 2 beta testeurs pour les tests
