@@ -1,3 +1,12 @@
+# Monday november 26th 2018
+
+- maj proteore.org -> 18.09
+- **add human expression data**, **add human protein features** : régler le problème de doublons
+- **id converter** : voir le problème d'inconsistance de conversion
+- mettre tous les outils dans beta tools
+- **outils kegg** définir les nouveaux noms (Yves et Florence)
+- **data manager** : faire la doc
+
 # Monday november 12th 2018
 
 - mettre toutes les cellules vides des tsv output en "NA" pour tous les outils
