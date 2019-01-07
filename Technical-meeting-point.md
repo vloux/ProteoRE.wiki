@@ -1,3 +1,18 @@
+# Monday January 7th 2019
+
+* formation proteore : 
+    - faire le support pédagogique (hands on) à partir du tuto use case 1 de proteore.org
+    - (Un potentiel use case "selection de biomarqueur)
+    - présentation et prise en main de galaxy d'approximativement 1H30
+    - faire des slides sur google drive pour la présentation de galaxy (Yves doit créer un dossier partagé)
+    - finir la trame des documents pour lundi
+* Commencer à faire l'outil interactome (from scratch)
+    - voir issue [#180](https://github.com/ifb-git/ProteoRE/issues/180) 
+* **add_expression_data (mouse)** :  voir l'API pour les protéines de souris
+* voir avec Céline Fleury pour l'ordre de mission sur Grenoble en février (7-8)
+* **VM proteore**: augmenter les ressources de la VM
+* **id_converter**: tester les performances d'id_converter.py (et du data manager)
+
 # Monday november 26th 2018
 
 - maj proteore.org -> 18.09
