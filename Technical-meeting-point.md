@@ -4,7 +4,8 @@
 - mise à jour du data manager
 - voir avec Céline Fleury pour l'ordre de mission sur Grenoble en février (7-8)
 - **VM proteore**: augmenter les ressources de la VM
-- **id_converter**: tester les performances d'id_converter.py 
+- **id_converter**: tester les performances d'id_converter.py
+- Fixer une date pour la venue de Florence à Jouy (28 février/ 1er Mars ?)
 
 
 # Monday January 7th 2019
