@@ -1,3 +1,12 @@
+# Monday January 14th 2019
+- supports pédagogique (hands on) pour les deux use case
+- mise à jour peptide atlas (Yves)
+- mise à jour du data manager
+- voir avec Céline Fleury pour l'ordre de mission sur Grenoble en février (7-8)
+- **VM proteore**: augmenter les ressources de la VM
+- **id_converter**: tester les performances d'id_converter.py 
+
+
 # Monday January 7th 2019
 
 * formation proteore : 
