@@ -1,3 +1,11 @@
+# Tuesday January 22th 2019
+- voir le problème des fichiers json avec planemo (questionner la communauté)
+- id converter (dernière version sur dev-migale) à tester (Yves et Florence)
+- régler le problème du data manager (fichier loc non mis à jour)
+- voir le problème de création d'environnement conda sur dev-migale (le numéro de version de package à installer n'est pas récupéré via le toolshed)
+- finir les hands on
+- créer l'outil d'annotation pour la souris #185
+
 # Monday January 14th 2019
 - supports pédagogique (hands on) pour les deux use case
 - mise à jour peptide atlas (Yves)
