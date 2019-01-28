@@ -1,3 +1,11 @@
+# Monday January 28th 2019
+- **peptide atlas ressource** : mettre à jour le data manager avec la nouvelle API de peptide atlas, mettre a jour les fichiers ressources de "Get MS/MS observations in tissue/fluid" [#186](https://github.com/ifb-git/ProteoRE/issues/186)
+- **interactome** : modif interface et fichiers outputs, voir bug souris: [#180](https://github.com/ifb-git/ProteoRE/issues/180)
+- **protein feature souris** : faire l'outil [#185](https://github.com/ifb-git/ProteoRE/issues/185)
+- **id converter** : voir pour ne garder que les uniprot "reviewed" dans les fichiers refs, à partir du fichier ".dat", -> simplification du fichier sortie pour l'utilisateur.
+- ajouter de l'espace à la VM proteore.org 
+- relecture du hands_on 2 (biomarkers selection)
+
 # Tuesday January 22th 2019
 - voir le problème des fichiers json avec planemo (questionner la communauté)
 - id converter (dernière version sur dev-migale) à tester (Yves et Florence)
