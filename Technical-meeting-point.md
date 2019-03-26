@@ -1,3 +1,54 @@
+# Tuesday March 26th 2019
+### Points administration :
+- **Admin Proteore.org** :
+	- besoin accès ssh
+	- envoi des credentials à Flo
+	- + procédure redémarrage
+
+- **Admin migale-proteore**
+	- envoi credentials + procédure
+
+- Ajouter Flo dans contact@proteore.org
+
+Ouverture Issue Github journal admin migale-proteore + proteore.org
+
+
+- **Flo est équipée d’un erreur Galaxy + Centos7 **
+- A installé Centos 7 + Galaxy
+- Sera opérationnelle pour Roscoff 
+
+
+- **Tests :**
+- Yves produit deux workflows qui font tourner l’ensemble des outils
+
+- **DataManager :**
+- Banques désynchronisées
+	- Deux releases : 2018, 2019
+	- David a repris pour 2019 avec DataManager. Qqch a merdé pour 2019 sur le nombre de segments TM.
+
+- Problème des TM à 0 dans NextProt
+	- Val & Flo investiguent
+
+- Ressource 2018 pas réferencée sur proteore.org et  migale-proteore
+	-> pas normal
+
+- **Communication :**
+	- Remercier Dave Clements pour l’inscription
+	- VL s’inscrit à ML dans instances publiques
+	- Yves met à jour la page statique sur GitHb pour mentionner la  dernière publi. Flo la met à jour sur Proteore.org
+	
+	- Papier à soumettre dans Proteomics. Recherche biomarqueurs. Fin avril.  Mentionner DataManager dans le Mat&Met. Deadline pour le 20 avril.
+	- Yves Keynote speaker invité dans un workshop invité à St Malo ( C-HPP) 13 mai. « Exploring the dark side of the human Proteome using the Proteore platform »
+	
+	- Yves soumet un abstract à Jobim (Valentin y sera)
+	- Yves et Flo iront sans doute à la GCC à Fribourg
+
+- **NNCR :** 
+	- Planning?
+	- proteore.org
+
+
+
 # Monday January 28th 2019
 - **peptide atlas ressource** : mettre à jour le data manager avec la nouvelle API de peptide atlas, mettre a jour les fichiers ressources de "Get MS/MS observations in tissue/fluid" [#186](https://github.com/ifb-git/ProteoRE/issues/186)
 - **interactome** : modif interface et fichiers outputs, voir bug souris: [#180](https://github.com/ifb-git/ProteoRE/issues/180)
