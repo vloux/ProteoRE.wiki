@@ -1,3 +1,27 @@
+# Tuesday April, 2nd 2019
+### Issues :
+https://github.com/ifb-git/ProteoRE/issues/214
+- Feature non attrapé dans les jsons
+- Modèle de données modifié cette année
+- Changer la source et prendre le XML pour avoir un fichier à downloader et être moins dépendant de la stabilité de l’API
+=> En l’état actuel des choses seul la version 2018 est complète
+-> VL envoie le script de test à Flo
+-> A désinstaller dans le XML
+
+
+https://github.com/ifb-git/ProteoRE/issues/215
+-> Pour tous les outils en mode copy-paste, pas + de 5000 arguments
+-> A faire lors de la mise à jour des différentes outils
+
+https://github.com/ifb-git/ProteoRE/issues/207
+En attente du redémarrage
+
+### Com : 3 abstracts
+- Abstract Jobim : VL y va
+- Abstract GCC : YV et FC y vont
+- Abstract HPP : talk invité de YV
+
+
 # Tuesday March 26th 2019
 ### Points administration :
 - **Admin Proteore.org** :
